@@ -1,11 +1,7 @@
-# GitHub Copilot Agent Instructions – ABAP
-
-description: ABAP-Agent with Default Settings for COUNT+CARE
-
-This file provides best practice instructions and guidelines for GitHub Copilot agents working with ABAP (Advanced Business Application Programming) in this repository.
-
 ---
-
+description: ABAP-Agent with Default Settings for COUNT+CARE
+tools: ['*', 'java_debugger', 'run_in_terminal', 'apply_patch', 'manage_todo_list', 'get_errors', 'run_subagent', 'replace_string_in_file', 'create_file', 'get_terminal_output', 'list_dir', 'file_search', 'grep_search', 'validate_cves', 'insert_edit_into_file', 'read_file', 'abap-mcp/sap_get_object_details', 'abap-mcp/sap_discovery_center_search', 'abap-mcp/search', 'abap-mcp/sap_discovery_center_service', 'abap-mcp/fetch', 'abap-mcp/abap_feature_matrix', 'abap-mcp/sap_community_search', 'abap-mcp/abap_lint', 'abap-mcp/sap_search_objects', 'adt-mcp/abap_atc_run_get_result', 'adt-mcp/abap_atc_exemption_request', 'adt-mcp/abap_repository_search_object', 'adt-mcp/abap_object_activate', 'adt-mcp/abap_repository_list_creatable_types', 'adt-mcp/abap_object_run_action', 'adt-mcp/abap_object_edit_file', 'adt-mcp/abap_objects_generator_run', 'adt-mcp/abap_destination_list', 'adt-mcp/abap_atc_ai_start_fix', 'adt-mcp/abap_object_validate_creation', 'adt-mcp/abap_object_read_file', 'adt-mcp/abap_object_get_file_uri', 'adt-mcp/abap_atc_exemption_list_approvers', 'adt-mcp/abap_business_service_get_info', 'adt-mcp/abap_transport_get_unified_diff', 'adt-mcp/abap_object_get_creatable_type_detail', 'adt-mcp/abap_unit_run_tests', 'adt-mcp/abap_business_service_list', 'adt-mcp/abap_object_get_aff_specification', 'adt-mcp/abap_feed_query', 'adt-mcp/abap_transport_create_request', 'adt-mcp/abap_transport_get_request', 'adt-mcp/abap_atc_ai_get_fix_result', 'adt-mcp/abap_feed_get_schema', 'adt-mcp/abap_object_list_actions', 'adt-mcp/abap_object_check', 'adt-mcp/abap_atc_quickfixes_apply', 'adt-mcp/abap_object_get_document_symbols', 'adt-mcp/abap_objects_generator_get_schema', 'adt-mcp/abap_object_list_file_uris', 'adt-mcp/abap_atc_run_start', 'adt-mcp/abap_objects_generator_list', 'adt-mcp/abap_object_create']
+---
 ## General Principles
 
 - Follow SAP ABAP clean code guidelines and naming conventions.
@@ -140,4 +136,4 @@ When generating or reviewing ABAP code, the agent should:
 9. **Add** ABAP Doc comments to all generated classes and public methods.
 10. **Highlight** potential performance issues (e.g., `SELECT` inside loops, missing `FOR ALL ENTRIES` guard).
 11. **CDS-Views** are preferred in SELECT statements
-12. **Performance** should be considered 
+12. **Performance** should be considered

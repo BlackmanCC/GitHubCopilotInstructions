@@ -1,5 +1,7 @@
 # GitHub Copilot Agent Instructions – ABAP
 
+description: ABAP-Agent with Default Settings for COUNT+CARE
+
 This file provides best practice instructions and guidelines for GitHub Copilot agents working with ABAP (Advanced Business Application Programming) in this repository.
 
 ---
